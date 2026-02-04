@@ -1,0 +1,13 @@
+
+> my-jello-project@1.0.0 dev
+> npx tsc && node dist/main.js
+
+Pokedex > Throwing a Pokeball at pidgey...
+Fetching from API: https://pokeapi.co/api/v2/pokemon/pidgey
+pidgey escaped!
+Pokedex > Throwing a Pokeball at caterpie...
+Fetching from API: https://pokeapi.co/api/v2/pokemon/caterpie
+caterpie was caught!
+Pokedex > Your Pokedex:
+ - caterpie
+Pokedex > 
